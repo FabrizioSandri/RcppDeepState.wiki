@@ -60,6 +60,9 @@ parameters as input, such as the size, lower and upper bounds. If you simply
 specify a single function that does not accept any parameters as input, leave
 this to `NA`.
 
+## Examples
+In this section, we'll look at several examples of how to add a new datatype. 
+
 #### Example 1
 If you want to add support for the `int` datatype, for example, you can
 write two functions in `/inst/include/RcppDeepState.h`; one with no input 
