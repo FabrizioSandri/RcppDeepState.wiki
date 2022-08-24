@@ -9,8 +9,8 @@ and you won't be able to examine that code. You can however create the test
 harness file manually as a workaround for this issue; RcppDeepState will utilize
 it if it is placed in the `/inst/testfiles` directory. 
 
-Adding support for this new datatype to RcppDeepState is a possible method. This
-article will guide you in this task.
+Another alternative is to add support for this new datatype to RcppDeepState, 
+and this article will guide you in this task.
 
 List of datatypes supported by RcppDeepState:
 * `Rcpp::NumericVector`
@@ -25,7 +25,7 @@ List of datatypes supported by RcppDeepState:
 
 ## Steps
 A new datatype can be added in two steps:
-* writing a function that randomly initializes this datatype;
+* defining a function that randomly initializes this datatype;
 * adding the new datatype to the table that lists all the available datatypes.
 
 #### First step
