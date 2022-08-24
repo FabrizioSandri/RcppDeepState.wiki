@@ -1,4 +1,3 @@
-# Add support for a new datatype
 This manual is intended to serve as a reference for users who want to extend 
 RcppDeepState's support for additional datatypes. Eight different datatypes are 
 supported by RcppDeepState as of the time this article was written. But what if 
