@@ -20,6 +20,7 @@ List of datatypes supported by RcppDeepState:
 * `std::double`
 * `std::string`
 * `std::int`
+* `std::float`
 
 
 ## Steps
